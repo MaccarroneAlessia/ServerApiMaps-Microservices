@@ -5,7 +5,7 @@ import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.test.context.TestPropertySource;
 
 @SpringBootTest
-@TestPropertySource(properties = {"google.maps.api.key=REMOVED_GOOGLE_API_KEY"})
+@TestPropertySource(properties = {"google.maps.api.key=DUMMY_KEY"})
 class TrafficApplicationTests {
 
 	@Test

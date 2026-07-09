@@ -1,6 +1,6 @@
 param (
-    [string]$DbPassword = "AjgrVqwjdC_ZbWvO",
-    [string]$GoogleApiKey = "REMOVED_GOOGLE_API_KEY"
+    [string]$DbPassword = "PASS",
+    [string]$GoogleApiKey = "API_KEY"
 )
 
 Write-Host "=========================================="
