@@ -80,7 +80,7 @@ public class GeocodingService {
                 .toUriString();
 
         try {
-            logger.info("Calling Google Geocoding API: {}", url);
+            logger.info("Calling Google Geocoding API for ({},{})", latitude, longitude);
             String response = restTemplate.getForObject(url, String.class);
             logger.debug("Geocoding API response: {}", response);
 

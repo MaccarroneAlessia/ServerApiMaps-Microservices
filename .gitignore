@@ -42,3 +42,6 @@ config-aws
 
 # Materiale
 materiale/
+
+# Log generato quando il nome del file di log non e' configurato
+logging.file.name_IS_UNDEFINED

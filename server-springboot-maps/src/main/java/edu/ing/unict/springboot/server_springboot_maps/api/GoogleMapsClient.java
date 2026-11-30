@@ -67,14 +67,14 @@ public class GoogleMapsClient implements GoogleMapsRemoteFacade {
                     .queryParam("key", apiKeyManager.getGoogleApiKey())
                     .toUriString();
 
-            logger.info("       ****Fetching route details from Google API: {}", apiUrl);
+            logger.info("       ****Fetching route details from Google API for {} -> {}", origin, destination);
             try {
                 // Executes the HTTP GET request to the Google API and maps the JSON response into a JsonNode.
                 ResponseEntity<JsonNode> response = restTemplate.getForEntity(apiUrl, JsonNode.class);
 
                 // Checks if the HTTP call was successful (2xx status code) and the response body is not null.
                 if (response.getStatusCode().is2xxSuccessful() && response.getBody() != null) {
-                    logger.info("       ****Extracting data: {}", apiUrl);
+                    logger.info("       ****Extracting data for {} -> {}", origin, destination);
                     JsonNode root = response.getBody();
                     JsonNode routes = root.path("routes");
 
